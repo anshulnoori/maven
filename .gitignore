@@ -1,0 +1,8 @@
+node_modules/
+.wrangler/
+.dev.vars
+.direnv/
+.envrc.local
+.pre-commit-config.yaml
+result
+result-*
